@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Responsive Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      background: url("./Clean_White (20).jpg") no-repeat center center fixed;
+      background-size: cover;
+      min-height: 100vh;
+      position: relative;
+      color: #111827;
+      /* true dark gray (better than pure black) */
+    }
+
+
+    body.scrolled::before {
+      background: rgba(0, 0, 0, 0.2);
+      /* slightly stronger on scroll */
+    }
+  </style>
+</head>
+
+<body class="font-sans text-gray-900">
+
+  <!-- Header -->
+  <header class="text-center py-12">
+    <h1 class="text-3xl md:text-4xl font-bold">
+      Josh Responsive Website
+    </h1>
+    <p class="mt-2 text-blue-600 font-bold text-lg">
+      Explore what we offer
+    </p>
+  </header>
+
+  <!-- Grid Layout -->
+  <section class="max-w-7xl mx-auto px-4 pb-12">
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+
+      <!-- Responsive Card -->
+
+      <!-- Card 1 -->
+      <div class="group relative backdrop-blur-lg bg-white/10 border border-white/20
+            rounded-2xl shadow-lg overflow-hidden
+            transition-all duration-300 ease-out
+            hover:scale-[1.04] hover:-translate-y-2 hover:shadow-2xl hover:bg-white/20
+            flex flex-col">
+
+        <div class="relative overflow-hidden rounded-t-2xl">
+          <img src="/Business.avif" alt="Business solutions" loading="lazy" class="w-full h-48 object-cover transition-all duration-300 ease-out
+                opacity-90 group-hover:opacity-100 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+        </div>
+
+        <div class="p-5 flex flex-col flex-grow justify-between">
+
+          <div>
+            <h2 class="text-lg font-semibold text-gray-900 tracking-wide">Business</h2>
+
+            <p class="mt-2 text-sm text-gray-700 leading-relaxed">
+              <span class="short-text">
+                Enhance your business strategies with innovative solutions...
+              </span>
+              <span class="full-text hidden">
+                Enhance your business strategies with innovative and scalable solutions.
+                We help organizations optimize operations, improve efficiency, and
+                achieve sustainable growth in competitive markets.
+              </span>
+            </p>
+
+            <button class="read-toggle mt-2 text-sm font-medium text-blue-600 hover:underline">
+              Read more
+            </button>
+          </div>
+
+          <button class="mt-5 w-full py-2.5 rounded-lg
+                   bg-white/70 hover:bg-white/90 border border-gray-300
+                   text-gray-900 transition-all duration-200
+                   focus:outline-none focus:ring-2 focus:ring-gray-400">
+            Learn More
+          </button>
+
+        </div>
+      </div>
+
+
+      <!-- Card 2 -->
+      <div class="group relative backdrop-blur-lg bg-white/10 border border-white/20
+            rounded-2xl shadow-lg overflow-hidden
+            transition-all duration-300 ease-out
+            hover:scale-[1.04] hover:-translate-y-2 hover:shadow-2xl hover:bg-white/20
+            flex flex-col">
+
+        <div class="relative overflow-hidden rounded-t-2xl">
+          <img src="/technology.avif" alt="Technology service solutions" loading="lazy" class="w-full h-48 object-cover
+                transition-all duration-300 ease-out
+                opacity-90 group-hover:opacity-100 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+        </div>
+
+        <div class="p-5 flex flex-col flex-grow justify-between">
+
+          <div>
+            <h2 class="text-lg font-semibold text-gray-900 tracking-wide">
+              Technology
+            </h2>
+
+            <p class="mt-2 text-sm text-gray-700 leading-relaxed">
+              <span class="short-text">
+                Discover modern tech solutions that improve efficiency and productivity...
+              </span>
+              <span class="full-text hidden">
+                Discover modern tech solutions that improve efficiency and productivity.
+                We provide cutting-edge tools, automation systems, and scalable platforms
+                designed to transform how businesses operate in the digital age.
+              </span>
+            </p>
+
+            <button class="read-toggle mt-2 text-sm font-medium text-blue-600 hover:underline">
+              Read more
+            </button>
+          </div>
+
+          <button class="mt-5 w-full py-2.5 rounded-lg
+                   bg-white/70 hover:bg-white/90
+                   border border-gray-300
+                   text-gray-900
+                   transition-all duration-200
+                   focus:outline-none focus:ring-2 focus:ring-gray-400">
+            Learn More
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="group relative backdrop-blur-lg bg-white/10 border border-white/20
+            rounded-2xl shadow-lg overflow-hidden
+            transition-all duration-300 ease-out
+            hover:scale-[1.04] hover:-translate-y-2 hover:shadow-2xl hover:bg-white/20
+            flex flex-col">
+
+        <div class="relative overflow-hidden rounded-t-2xl">
+          <img src="/HealthCare.avif" alt="Healthcare services" loading="lazy" class="w-full h-48 object-cover transition-all duration-300 ease-out
+                opacity-90 group-hover:opacity-100 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+        </div>
+
+        <div class="p-5 flex flex-col flex-grow justify-between">
+
+          <div>
+            <h2 class="text-lg font-semibold text-gray-900 tracking-wide">Healthcare</h2>
+
+            <p class="mt-2 text-sm text-gray-700 leading-relaxed">
+              <span class="short-text">
+                Access reliable healthcare services designed to improve your well-being...
+              </span>
+              <span class="full-text hidden">
+                Access reliable healthcare services designed to improve your well-being.
+                We provide professional care, modern facilities, and personalized health
+                solutions to ensure a healthier and happier life.
+              </span>
+            </p>
+
+            <button class="read-toggle mt-2 text-sm font-medium text-blue-600 hover:underline">
+              Read more
+            </button>
+          </div>
+
+          <button class="mt-5 w-full py-2.5 rounded-lg
+                   bg-white/70 hover:bg-white/90 border border-gray-300
+                   text-gray-900 transition-all duration-200
+                   focus:outline-none focus:ring-2 focus:ring-gray-400">
+            Learn More
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="group relative backdrop-blur-lg bg-white/10 border border-white/20
+            rounded-2xl shadow-lg overflow-hidden
+            transition-all duration-300 ease-out
+            hover:scale-[1.04] hover:-translate-y-2 hover:shadow-2xl hover:bg-white/20
+            flex flex-col">
+
+        <div class="relative overflow-hidden rounded-t-2xl">
+          <img src="/Education.avif" alt="Education services" loading="lazy" class="w-full h-48 object-cover transition-all duration-300 ease-out
+                opacity-90 group-hover:opacity-100 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+        </div>
+
+        <div class="p-5 flex flex-col flex-grow justify-between">
+
+          <div>
+            <h2 class="text-lg font-semibold text-gray-900 tracking-wide">Education</h2>
+
+            <p class="mt-2 text-sm text-gray-700 leading-relaxed">
+              <span class="short-text">
+                Learn new skills and grow your knowledge with our expert resources...
+              </span>
+              <span class="full-text hidden">
+                Learn new skills and grow your knowledge with our expert resources.
+                Our programs are designed to empower individuals with practical skills,
+                modern learning tools, and career advancement opportunities.
+              </span>
+            </p>
+
+            <button class="read-toggle mt-2 text-sm font-medium text-blue-600 hover:underline">
+              Read more
+            </button>
+          </div>
+
+          <button class="mt-5 w-full py-2.5 rounded-lg
+                   bg-white/70 hover:bg-white/90 border border-gray-300
+                   text-gray-900 transition-all duration-200
+                   focus:outline-none focus:ring-2 focus:ring-gray-400">
+            Learn More
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- ✅ FOOTER HERE -->
+  <footer class="mt-1 backdrop-blur-md bg-white/10 border-t border-white/20">
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-white/20 py-4 text-center
+            bg-[url('./clean-white-4.jpg')] bg-cover bg-center">
+
+      <div class="absolute inset-0 bg-white/40"></div>
+
+      <p class="relative text-sm text-gray-1000">
+        © 2026 Responsive Website. All rights reserved.
+      </p>
+    </div>
+
+  </footer>
+
+  <!-- ✅ PLACE YOUR SCRIPT HERE -->
+  <script>
+    document.querySelectorAll('.read-toggle').forEach(button => {
+      button.addEventListener('click', () => {
+        const container = button.parentElement;
+
+        const shortText = container.querySelector('.short-text');
+        const fullText = container.querySelector('.full-text');
+
+        const isExpanded = !fullText.classList.contains('hidden');
+
+        if (isExpanded) {
+          fullText.classList.add('hidden');
+          shortText.classList.remove('hidden');
+          button.textContent = 'Read more';
+        } else {
+          fullText.classList.remove('hidden');
+          shortText.classList.add('hidden');
+          button.textContent = 'Show less';
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>
